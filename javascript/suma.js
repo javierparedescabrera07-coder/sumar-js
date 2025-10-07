@@ -1,0 +1,27 @@
+function sumar(e){
+    //obtenemos el valor del primer numero desde el formulario
+    let numero1=parseInt(document.getElementById("numero1").value);
+    let numero2=parseInt(document.getElementById("numero2").value);
+
+    document.writeln("<h1>Valor de la suma de los dos numeros </h1>")
+    document.writeln("<br> El valor del primer numero es : "+ numero1);
+    document.writeln("<br> El valor del segundo numero es : "+ numero2);
+    
+    //suma
+    let suma=numero1+numero2;
+    document.writeln("<br>La suma de:"+ numero1 + "+" + numero2 + "= " + suma);
+    //resta
+    let resta=numero1-numero2;
+    document.writeln("<br> El valor de la resta de" + numero1 + "-" + numero2 + "= " + resta); 
+    //multiplicacion
+    let multiplicacion=numero1*numero2;
+    document.writeln("<br> El valor de la multiplicacion de" + numero1 + "*" + numero2 + "= " + multiplicacion); 
+    //division
+    let division=numero1/numero2;
+    document.writeln("<br> El valor de la division de" + numero1 + "/" + numero2 + "= " + division); 
+    //Raiz cuadrada
+   /* let raiz=parseFloat(Math.sqrt(suma));
+    document.writeln("<br> El valor de la raiz cuadrada de "+ suma + " es:" + raiz);*/
+
+
+}
